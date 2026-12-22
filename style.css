@@ -1,0 +1,334 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fff8f3;
+  color: #70434e;
+  overflow-x: hidden;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+/* HALAMAN AWAL */
+
+.opening {
+  min-height: 100vh;
+  min-height: 100svh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 25px;
+
+  background: #fffaf5;
+}
+
+.envelope {
+  font-size: 70px;
+  animation: float 3s infinite ease-in-out;
+}
+
+.opening h1 {
+  font-size: clamp(32px, 8vw, 55px);
+  margin: 15px 0;
+}
+
+.opening p {
+  color: #99757d;
+  margin-bottom: 25px;
+}
+
+#openBtn {
+  padding: 14px 35px;
+  border-radius: 30px;
+
+  background: #b96e83;
+  color: white;
+
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+#openBtn:hover {
+  background: #974e65;
+  transform: scale(1.05);
+}
+
+/* HALAMAN KEJUTAN */
+
+#surprise {
+  animation: fadeIn 1.5s ease;
+}
+
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 30px 20px;
+
+  background: linear-gradient(160deg, #fff5ed, #f5d4dc, #fff8f2);
+}
+
+.flower {
+  font-size: 75px;
+  animation: float 3s infinite ease-in-out;
+}
+
+.date {
+  font-size: 13px;
+  letter-spacing: 5px;
+  margin-top: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 9vw, 75px);
+  line-height: 1.15;
+  color: #a45169;
+  margin: 20px 0;
+}
+
+.subtitle {
+  font-size: clamp(16px, 4vw, 22px);
+  line-height: 1.6;
+}
+
+.scroll-down {
+  margin-top: 40px;
+  font-size: 14px;
+  animation: float 2s infinite ease-in-out;
+}
+
+/* PESAN IBU */
+
+.message {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.message-card {
+  max-width: 650px;
+  margin: auto;
+
+  padding: 35px 22px;
+  background: white;
+  border-radius: 22px;
+
+  box-shadow: 0 6px 25px #a4516915;
+}
+
+.flower-small {
+  font-size: 45px;
+}
+
+h2 {
+  font-size: clamp(28px, 6vw, 42px);
+  color: #a45169;
+  margin-bottom: 18px;
+}
+
+.message p {
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.signature {
+  font-style: italic;
+  color: #b36c80;
+}
+
+/* FOTO MOMENTS */
+
+.moments {
+  background: #f8e5e8;
+  padding: 60px 15px;
+  text-align: center;
+}
+
+.slider {
+  display: flex;
+  gap: 16px;
+
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 10px 0;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.photo-card {
+  flex: 0 0 82%;
+  max-width: 320px;
+
+  background: white;
+  padding: 12px 12px 20px;
+  border-radius: 15px;
+
+  scroll-snap-align: center;
+
+  box-shadow: 0 5px 15px #70404a20;
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.photo-card p {
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.controls button {
+  background: #b96e83;
+  color: white;
+
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+/* PENUTUP */
+
+.ending {
+  padding: 80px 20px;
+  text-align: center;
+  line-height: 2;
+}
+
+/* TOMBOL MUSIK */
+
+.music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  width: 48px;
+  height: 48px;
+
+  border-radius: 50%;
+  background: #a45169;
+  color: white;
+
+  font-size: 24px;
+  z-index: 10;
+}
+
+/* ANIMASI BUNGA */
+
+.petal {
+  position: fixed;
+  top: -50px;
+  pointer-events: none;
+  z-index: 5;
+
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* TAMPILAN LAPTOP */
+
+@media (min-width: 768px) {
+  .slider {
+    justify-content: flex-start;
+  }
+
+  .photo-card {
+    flex-basis: 280px;
+  }
+}
+
+/* TAMPILAN HP */
+
+@media (max-width: 480px) {
+  .message-card {
+    padding: 25px 18px;
+  }
+
+  .message p {
+    font-size: 16px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .flower {
+    font-size: 60px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

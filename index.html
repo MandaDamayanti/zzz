@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Special for Mom</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HALAMAN AWAL -->
+    <section id="opening" class="opening">
+      <div class="opening-content">
+        <div class="envelope">💌</div>
+
+        <h1>A Little Surprise</h1>
+        <p>Something special for you.</p>
+
+        <button id="openBtn">Open Surprise ♡</button>
+      </div>
+    </section>
+
+    <!-- HALAMAN SETELAH DIBUKA -->
+    <main id="surprise" hidden>
+      <!-- HALAMAN UTAMA -->
+      <section class="hero">
+        <div class="flower">🌷</div>
+
+        <p class="date">22 DECEMBER</p>
+
+        <h1>Happy Mother's Day</h1>
+
+        <p class="subtitle">To the most special woman in my life.</p>
+
+        <div class="scroll-down">Scroll ke bawah ↓</div>
+      </section>
+
+      <!-- PESAN UNTUK IBU -->
+      <section class="message">
+        <div class="message-card">
+          <div class="flower-small">🌸</div>
+
+          <h2>Untuk Ibu</h2>
+
+          <p>
+            Terima kasih sudah selalu ada, menjaga, menyayangi, dan mendukung
+            setiap langkahku.
+          </p>
+
+          <p>Terima kasih sudah menjadi rumah terbaik untuk aku pulang.</p>
+
+          <p>
+            Aku mungkin jarang mengatakannya, tapi aku sayang banget sama Ibu.
+          </p>
+
+          <p class="signature">With love, your daughter ♡</p>
+        </div>
+      </section>
+
+      <!-- FOTO KENANGAN -->
+      <section class="moments">
+        <h2>Our Moments</h2>
+
+        <p>Geser foto ke samping yaa ♡</p>
+
+        <div class="slider" id="slider">
+          <div class="photo-card">
+            <img src="foto/foto1.jpg" alt="Kenangan 1" />
+            <p>Our beautiful moment</p>
+          </div>
+
+          <div class="photo-card">
+            <img src="foto/foto2.jpg" alt="Kenangan 2" />
+            <p>My favorite memory</p>
+          </div>
+
+          <div class="photo-card">
+            <img src="foto/foto3.jpg" alt="Kenangan 3" />
+            <p>Always together</p>
+          </div>
+
+          <div class="photo-card">
+            <img src="foto/foto4.jpg" alt="Kenangan 4" />
+            <p>Forever grateful</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="prev" aria-label="Foto sebelumnya">❮</button>
+          <button id="next" aria-label="Foto berikutnya">❯</button>
+        </div>
+      </section>
+
+      <!-- PENUTUP -->
+      <section class="ending">
+        <div class="flower">💐</div>
+
+        <h2>I Love You, Mom</h2>
+
+        <p>Today, tomorrow, and always.</p>
+
+        <p class="signature">With love ♡</p>
+      </section>
+
+      <!-- TOMBOL MUSIK -->
+      <button
+        id="musicBtn"
+        class="music-btn"
+        aria-label="Putar atau jeda musik"
+      >
+        ♫
+      </button>
+    </main>
+
+    <audio id="music" src="musik/lagu.mp3" loop></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
